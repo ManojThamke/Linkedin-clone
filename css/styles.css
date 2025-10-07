@@ -1,0 +1,693 @@
+/* General Reset */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+        background-color: #f3f2ef;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+nav {
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem 0.5rem;
+}
+/* Left navbar Section */
+.nav-left {
+        display: flex;
+        align-items: center;
+        margin-left: 15%;
+}
+/* Logo */
+.nav-logo {
+        width: 25px;
+        height: auto;
+}
+/* Responsive images for logo and other icons */
+nav img {
+        max-width: 100%;
+        height: auto;
+}
+/* Search bar inside the navbar */
+nav input {
+        margin-left: 1rem;
+        width: 15rem;
+        background-color: #e4eff5;
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+        border: 1px solid #ddd;
+}
+
+.nav-right {
+        display: flex;
+        align-items: center;
+        margin-right: 20%;
+        margin-left: 2rem;
+}
+/* navbar link styling */
+.nav-link {
+        display: flex;
+        font-display: column;
+        align-items: center;
+        margin-left: 0.5rem;
+}
+
+.nav-link img {
+        width: 40px;
+        margin-bottom: 0.2rem;
+}
+
+.nav-link span {
+        font-size: 1rem;
+}
+
+/* Main Layout */
+main {
+        display: flex;
+        justify-content: space-between;
+        padding: 2rem;
+}
+
+/* Side Section */
+.side-section {
+        width: 18%;
+}
+
+.side-section>div {
+        background-color: white;
+        margin-bottom: 0.5rem;
+        padding: 0;
+        border-radius: 0.3rem;
+        box-shadow: 0 0.2rem 0.3rem rgba(0, 0, 0, 0.1);
+}
+
+/* Left Section */
+
+#leftsidebar {
+        margin-left: 17.5%;
+        width: 14%;
+}
+/* Profile card */
+.profile-card {
+        text-align: center;
+        position: relative;
+}
+/* Profile background Image */
+.profile-background img {
+        width: 100%;
+        height: 5rem;
+        object-fit: cover;
+        border-radius: 0.3rem 0.3rem 0 0;
+}
+/* profile Picture styling */
+.profile-image {
+        position: absolute;
+        top: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 6.3rem;
+        height: 6.3rem;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 0.3rem solid #fff;
+}
+/* Ensures profile image is responsive */
+.profile-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+}
+/* profile Information  */
+.profile-info {
+        margin-top: 3.8rem;
+}
+
+.profile-info h2 {
+        font-size: 1.5rem;
+        margin: 0.6rem 0;
+}
+
+.profile-info p {
+        color: #666;
+        margin-bottom: 1.3rem;
+}
+/* Action Button */
+.profile-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 0rem;
+}
+
+.button-container {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+}
+/* Styling for profile action buttons */
+.profile-actions button {
+        width: 100%;
+        height: 100%;
+        padding: 1rem;
+        border: none;
+        background-color: white;
+        color: #000000;
+        border-radius: 0.3rem;
+        cursor: pointer;
+        transition: background-color 0.3s, color 0.3s;
+}
+/* Hover effect for profile action buttons */
+.profile-actions button:hover {
+        background-color: #f0f0f0;
+        color: #000000;
+}
+/* Premium offer section styling */
+.premium-button {
+        position: relative;
+}
+
+.premium-offer {
+        display: block;
+        color: #000000;
+        font-weight: bold;
+        margin-top: 0.3rem;
+        font-size: 0.9rem;
+}
+
+.premium-offer:hover {
+        background-color: #f0f0f0;
+        color: #0073b1;
+}
+/* Divider between elements */
+.button-divider {
+        border: 0;
+        height: 0.1rem;
+        background: #ccc;
+        margin: 0;
+}
+
+hr {
+        border: 0;
+        height: 0.1rem;
+        background: #ccc;
+        margin: 0;
+}
+
+/* Recent Activity Section */
+.recent-activity {
+        background-color: white;
+        padding: 1rem;
+        margin-bottom: 0;
+}
+/* Recent activity section headers */
+.recent-activity h3 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+        color: #000;
+        padding-left: 0.5rem;
+        padding-top: 0.5rem;
+}
+
+.recent-activity ul {
+        list-style: none;
+        padding-left: 0.5rem;
+        padding-bottom: 0.5rem;
+}
+
+.recent-activity li {
+        margin: 0.5rem 0;
+        display: flex;
+        align-items: center;
+}
+
+.activity-icon {
+        margin-right: 0.5rem;
+        font-size: 1rem;
+        color: #585c5e;
+}
+
+.hashtag-section {
+        background-color: white;
+        padding: 1rem;
+        margin-top: 0;
+}
+
+.hashtag-section h3 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+        color: #000;
+        padding-left: 0.5rem;
+        padding-top: 0.5rem;
+}
+
+.hashtag-section ul {
+        list-style: none;
+        padding: 0;
+        padding-left: 0.5rem;
+}
+
+.hashtag-section li {
+        margin: 0.5rem 0;
+        color: #585c5e;
+        padding-left: 0.5rem;
+}
+
+.view-more {
+        background: none;
+        color: #0073b1;
+        border: none;
+        padding: 0;
+        padding-left: 0.7rem;
+        cursor: pointer;
+        text-align: left;
+        margin-top: 0.5rem;
+        padding-bottom: 0.5rem;
+}
+
+.view-more:hover {
+        color: #005f8d;
+}
+
+
+
+/* Middle Section */
+.middle-section {
+        width: 35%;
+        margin-left: 1%;
+        margin-right: 1%;
+}
+/* Post creation area */
+.create-post {
+        width: 100%;
+        padding: 1.5rem;
+        border: 0.1rem solid white;
+        border-radius: 0.5rem;
+        background-color: #fff;
+        box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.create-post-content {
+        display: flex;
+        flex-direction: column;
+}
+
+.post-header {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+}
+
+.post-header img {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+}
+
+.post-header input {
+        flex-grow: 1;
+        padding: 1rem 1.5rem;
+        border: 0.1rem solid #dcdcdc;
+        border-radius: 5rem;
+        font-size: 0.9rem;
+        color: #000000;
+        outline: none;
+}
+
+.post-header input::placeholder {
+        color: #000000;
+}
+/* Post options styling*/
+.post-options {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        padding: 0.5rem;
+        padding-bottom: 0;
+}
+
+.post-option {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #555;
+        cursor: pointer;
+        padding: 0.5rem 1.5rem;
+        background-color: #f9f9f9;
+        border-radius: 0.5rem;
+        border: 0.1rem solid #ddd;
+        transition: background-color 0.3s, color 0.3s;
+        border: none;
+        outline: none;
+}
+
+.post-option img {
+        width: 1.5rem;
+        height: 1.5rem;
+        object-fit: contain;
+}
+
+.post-option:hover {
+        background-color: #e0e0e0;
+        color: #333;
+}
+
+.post-option span {
+        font-size: 1rem;
+}
+
+/* Post Header Content */
+.post-header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 0.2rem;
+        margin-bottom: 0.5rem;
+}
+
+.divider {
+        flex-grow: 1;
+        height: 0.1rem;
+        background-color: #ccc;
+        border: none;
+        margin: 0;
+}
+
+.sort-by {
+        font-size: 0.75rem;
+        color: #666;
+        margin-left: 0.5rem;
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+}
+
+.sort-by strong {
+        font-weight: bold;
+        color: black;
+}
+
+.sort-by:after {
+        content: " ▼";
+        /* Adds the down arrow */
+        font-size: 0.75rem;
+        color: black;
+        margin-left: 0.2rem;
+}
+
+
+/* Post Section Styling */
+.post {
+        background-color: white;
+        border-radius: 0.5rem;
+        padding: 1.25rem;
+        margin: 1rem 0;
+        margin-top: 0.5rem;
+        margin-bottom: 2rem 0;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Post Header */
+.post-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+}
+
+.post-profile-pic {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+        margin-right: 1rem;
+}
+
+.post-info h3 {
+        margin: 0;
+        font-size: 1.2rem;
+}
+
+.post-info p {
+        color: #666;
+        margin: 0;
+        font-size: 0.9rem;
+}
+
+.post-time {
+        font-size: 0.8rem;
+        color: #999;
+}
+
+/* Post Content */
+.post-content h2 {
+        font-size: 1rem;
+        color: #0073b1;
+        margin: 0.5rem 0;
+}
+
+.post-content h3 {
+        font-size: 1rem;
+        margin: 0.5rem 0;
+}
+
+.post-content p {
+        font-size: 1rem;
+        color: #333;
+}
+
+/* Post Image */
+.post-image img {
+        width: 100%;
+        margin-top: 0.5rem;
+        border-radius: 0rem;
+        object-fit: cover;
+}
+
+/* Post Video */
+.post-Video {
+        margin: 1rem 0;
+        overflow: hidden;
+        background-color: #f3f3f3;
+}
+
+.post-Video video {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+}
+
+
+/* Post Footer */
+.post-footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 1rem;
+}
+
+.reaction-btn {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        padding: 0.5rem 1rem;
+        background-color: #f9f9f9;
+        border: none;
+        border-radius: 0.3rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-size: 0.9rem;
+}
+
+.reaction-btn:hover {
+        background-color: #e6e6e6;
+}
+
+.reaction-btn img {
+        width: 1.25rem;
+        height: 1.25rem;
+}
+
+
+/* Right Sidebar */
+#rightsidebar {
+        margin-right: 15%;
+        width: 20%;
+        gap: 1.5rem;
+}
+
+/* Styling for News Card */
+.news-card {
+        background-color: white;
+        padding: 1.5rem;
+        padding-left: 2rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.news-title {
+        font-size: 1.4rem;
+        padding-left: 0.5rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+}
+
+.news-subtitle {
+        color: #666;
+        padding-left: 0.5rem;
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 1rem;
+}
+
+.news-list {
+        list-style: none;
+        padding: 0;
+        padding-left: 0.5rem;
+}
+
+.news-list li {
+        padding: 0.5rem 0;
+        border-bottom: 1px solid #ddd;
+}
+
+.news-item-title {
+        font-size: 1rem;
+        font-weight: 600;
+        margin: 0;
+}
+
+.news-timestamp {
+        font-size: 0.9rem;
+        color: #888;
+}
+
+.show-more {
+        background-color: white;
+        color: #2e2d2d;
+        font-size: 1rem;
+        font-weight: 500;
+        border: none;
+        margin-top: 1rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+}
+
+.show-more span {
+        font-size: 1rem;
+        margin-left: 0.5rem;
+}
+
+.show-more:hover {
+        text-decoration: none;
+        color: #000;
+        transform: 0 0 10px black;
+        background-color: #ccc;
+}
+
+/* Media Queries */
+
+/* For tablets and smaller screens */
+@media only screen and (max-width: 768px) {
+
+        nav {
+                flex-direction: column;
+                padding: 1rem;
+        }
+
+        .nav-left {
+                margin-left: 0;
+                justify-content: center;
+        }
+
+        .nav-right {
+                margin-right: 0;
+                justify-content: center;
+        }
+
+        .middle-section {
+                width: 100%;
+                margin: 0;
+        }
+
+        #leftsidebar,
+        #rightsidebar {
+                display: none;
+        }
+
+        .post-header img {
+                width: 3rem;
+                height: 3rem;
+        }
+
+        .post-header input {
+                padding: 0.75rem;
+                font-size: 0.85rem;
+        }
+
+        .reaction-btn {
+                padding: 0.3rem 0.75rem;
+                font-size: 0.8rem;
+        }
+}
+
+/* For mobile phones */
+@media only screen and (max-width: 480px) {
+
+        nav {
+                flex-direction: column;
+                padding: 0.5rem;
+        }
+
+        .nav-left input {
+                width: 100%;
+        }
+
+        .middle-section {
+                width: 100%;
+                padding: 1rem;
+        }
+
+        .post-option {
+                flex-direction: column;
+                padding: 0.3rem;
+                font-size: 0.8rem;
+        }
+
+        .post-option img {
+                width: 1rem;
+                height: 1rem;
+        }
+
+        .profile-image {
+                width: 5rem;
+                height: 5rem;
+        }
+
+        .profile-info h2 {
+                font-size: 1.2rem;
+        }
+
+        .profile-info p {
+                font-size: 0.9rem;
+        }
+
+        .post-content h2,
+        .post-content h3,
+        .post-content p {
+                font-size: 0.9rem;
+        }
+
+        .post-footer {
+                flex-direction: column;
+                gap: 0.5rem;
+        }
+}
